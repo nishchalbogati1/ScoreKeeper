@@ -1,0 +1,29 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+img{
+    height: 200px;
+    width: 400px;
+}
+#scoreBtn{
+    padding-top: 20px;
+}
+#player1{
+    background-color: #00CBA8;
+}
+#player2{
+    background-color: #2B8DD6;
+}
+#resetScore{
+    background-color: #EE3E5D;
+}
+#winningSelect{
+    border-radius: 25px;
+}
+.success{
+    color: #00CBA8;
+}
+.danger{
+    color: #EE3E5D;
+}
